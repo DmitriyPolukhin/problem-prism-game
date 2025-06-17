@@ -1,6 +1,108 @@
-# Getting Started with Create React App
+# The Problem Prism Game
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Игра для продуктовых дизайнеров, которая вызывает их думать на ходу, сотрудничать и быстро генерировать решения.
+
+## 🎮 Описание игры
+
+**The Problem Prism** — это увлекательная командная игра для 1-6 игроков, которая состоит из трех раундов:
+
+1. **Round 1: Silent Ideation** (10 минут) - Индивидуальная генерация идей на основе секретных персон и ограничений
+2. **Round 2: Perspective Share & Converge** (2 минуты на игрока) - Презентация лучших идей и раскрытие персон
+3. **Round 3: Collaborative Concepting** (20 минут) - Совместное создание единого продуктового концепта
+
+## 🚀 Быстрый старт
+
+### Предварительные требования
+
+- Node.js (версия 14 или выше)
+- npm или yarn
+- Firebase проект
+- Gemini API ключ (опционально, для ИИ функций)
+
+### Установка
+
+1. Клонируйте репозиторий:
+```bash
+git clone https://github.com/DmitriyPolukhin/problem-prism-game.git
+cd problem-prism-game
+```
+
+2. Установите зависимости:
+```bash
+npm install
+```
+
+3. Создайте `.env` файл на основе `.env.example`:
+```bash
+cp .env.example .env
+```
+
+4. Заполните `.env` файл своими конфигурациями:
+```env
+# Firebase Configuration
+REACT_APP_FIREBASE_API_KEY=your_firebase_api_key
+REACT_APP_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
+REACT_APP_FIREBASE_PROJECT_ID=your_project_id
+REACT_APP_FIREBASE_STORAGE_BUCKET=your_project.appspot.com
+REACT_APP_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
+REACT_APP_FIREBASE_APP_ID=your_app_id
+
+# App Configuration
+REACT_APP_APP_ID=problem-prism-production
+
+# Gemini API Configuration (optional)
+REACT_APP_GEMINI_API_KEY=your_gemini_api_key
+```
+
+5. Запустите проект локально:
+```bash
+npm start
+```
+
+## 🌍 Развертывание на GitHub Pages
+
+1. Обновите `homepage` в `package.json`:
+```json
+"homepage": "https://ВАШ_ПОЛЬЗОВАТЕЛЬ.github.io/ИМЯ_РЕПОЗИТОРИЯ"
+```
+
+2. Разверните:
+```bash
+npm run deploy
+```
+
+## ⚙️ Настройка Firebase
+
+1. Создайте проект в [Firebase Console](https://console.firebase.google.com/)
+2. Включите:
+   - Authentication (Anonymous authentication)
+   - Firestore Database
+3. Скопируйте конфигурацию веб-приложения в `.env`
+
+## 🤖 Настройка Gemini API (опционально)
+
+1. Перейдите в [Google AI Studio](https://aistudio.google.com/app/apikey)
+2. Создайте API ключ
+3. Добавьте его в `.env` как `REACT_APP_GEMINI_API_KEY`
+
+**Примечание:** Без Gemini API функции "Expand Idea" и "Critique Concept" будут недоступны.
+
+## 🎯 Как играть
+
+1. **Создание игры:** Введите ваше имя и нажмите "Create New Game"
+2. **Присоединение:** Другие игроки могут присоединиться по Game ID
+3. **Старт:** Хост запускает игру когда все готовы
+4. **Играйте:** Следуйте инструкциям для каждого раунда
+
+## 🛠️ Технологии
+
+- **Frontend:** React 19, Tailwind CSS
+- **Backend:** Firebase (Firestore, Authentication)
+- **AI:** Google Gemini API
+- **Deployment:** GitHub Pages
+- **Build:** Create React App
+
+## 📝 Доступные скрипты
 
 ## Available Scripts
 
