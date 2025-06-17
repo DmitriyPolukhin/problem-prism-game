@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/problem-prism-game/static/css/main.4e382b9e.css",
+    "main.js": "/problem-prism-game/static/js/main.f3621cc7.js",
+    "static/js/453.8255f6f9.chunk.js": "/problem-prism-game/static/js/453.8255f6f9.chunk.js",
+    "index.html": "/problem-prism-game/index.html",
+    "main.4e382b9e.css.map": "/problem-prism-game/static/css/main.4e382b9e.css.map",
+    "main.f3621cc7.js.map": "/problem-prism-game/static/js/main.f3621cc7.js.map",
+    "453.8255f6f9.chunk.js.map": "/problem-prism-game/static/js/453.8255f6f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4e382b9e.css",
+    "static/js/main.f3621cc7.js"
+  ]
+}
